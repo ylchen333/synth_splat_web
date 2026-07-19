@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.wrangler/
+.DS_Store
+._*
+**/._*
+*.ply
+*.spz
+*.splat
+

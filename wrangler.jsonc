@@ -1,0 +1,13 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "synthsplat",
+  "compatibility_date": "2026-07-19",
+  "pages_build_output_dir": "./dist",
+  "r2_buckets": [
+    {
+      "binding": "SPLATS",
+      "bucket_name": "synthsplat-assets"
+    }
+  ]
+}
+

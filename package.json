@@ -1,0 +1,13 @@
+{
+  "name": "synthsplat",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "sh scripts/build-pages.sh",
+    "dev": "npm run build && wrangler pages dev dist"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
+

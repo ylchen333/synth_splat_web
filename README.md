@@ -1,4 +1,6 @@
 # SynthSplat
+![Project Screenshot](ss_city.png)
+
 
 An audio-reactive Gaussian-splat viewer prepared for Git-connected Cloudflare Pages deployment. The repository contains no splat binaries: Pages serves the application, while a same-origin Pages Function streams the private assets from the `synthsplat-assets` R2 bucket.
 

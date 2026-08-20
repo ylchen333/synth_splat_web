@@ -1,0 +1,40 @@
+{
+  "world_id": "f8d595d5-9006-4413-a1e5-2b534854e2c9",
+  "display_name": "",
+  "tags": null,
+  "assets": {
+    "mesh": {
+      "collider_mesh_url": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/1231be08.glb",
+      "hq_mesh_url": null,
+      "full_res_mesh_url": null
+    },
+    "imagery": {
+      "pano_url": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/9c21b4ab-37f5-4d42-8dd9-bd4419bd1b27_panos/rgb_0.png"
+    },
+    "splats": {
+      "spz_urls": {
+        "500k": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/80bfaa93-aea1-4b3c-b624-2a0b5aa95096_ceramic_500k.spz",
+        "100k": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/e47e728c-81f2-4bfe-a162-d816205fe941_dust_100k.spz",
+        "150k": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/db0b11a0-f2f7-44ef-8526-58071ff69060_ceramic_150k.spz",
+        "full_res": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/68e14940-910a-4ca4-ae9d-c61385abacc3_ceramic.spz"
+      },
+      "semantics_metadata": {
+        "metric_scale_factor": 0.8974823,
+        "ground_plane_offset": 0.5018708
+      }
+    },
+    "thumbnail_url": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/feaa1348-0005-4481-a3a6-0b3a9fbbcec2_sand_mpi/thumbnail.webp",
+    "caption": "Song-specific direction for 'HARDX (Official Audio)': Build a vast industrial canal beneath suspended skybridges, still black water and slow luminous haze. The analysis indicates genre electronic (48%), mood chillout, and instrumentation female vocalists; leading tags are electronic, dance, electro, House, electronica. Let those qualities control spatial rhythm, density, with a ice cyan, phosphor emerald, and restrained amber accent palette. Make this world visually distinct for this song. Base visual specification: Visual Direction Spec Sheet: Geometric Color-Field Neo-Noir 1. Style Definition & Creative Philosophy Geometric Color-Field Neo-Noir is a reductive architectural aesthetic that synthesizes Mark Rothko’s luminous atmospheric color fields, Piet Mondrian’s orthogonal grid discipline, and cyberpunk/neo-noir worldbuilding. The aesthetic intentionally rejects high-frequency video game clutter, photorealistic texture noise, and figurative distraction in favor of monumental geometric mass, high-contrast chiaroscuro, and breathing planes of self-illuminating color. 2. Core Visual Rules & Constraints Strict Non-Figurative Policy: Strictly zero humans, crowds, drivers, or characters. The city itself is the sole protagonist. Reductive Geometry over Micro-Detail: Architecture is deconstructed into massive rectangular slabs, stepped ziggurat blocks, and clean linear perspective axes. Impressionistic Environmental Layer: Details exist only as restrained visual cues: Concentric circular ripple rings on flat dark puddles. Diffused circular halos from isolated sodium streetlamps. Abstract vertical neon sign bars and rectangular glyphs without readable brand logos. Subtle vertical rain streaks catching directional rim light. Absence of Diffuse Ambient Light: Deep, uncompromised negative space (#000000) anchors every frame, allowing linear neon vectors and color fields to achieve maximum luminance. 3. Color Architecture & Palette Matrix | Role | Color Name | Hex Code |"
+  },
+  "created_at": null,
+  "updated_at": null,
+  "permission": {
+    "public": false,
+    "allowed_readers": [],
+    "allowed_writers": [],
+    "allow_id_access": false
+  },
+  "world_prompt": null,
+  "world_marble_url": "https://marble.worldlabs.ai/world/f8d595d5-9006-4413-a1e5-2b534854e2c9",
+  "model": null
+}

@@ -1,0 +1,584 @@
+{
+  "worlds": [
+    {
+      "track_id": "139001941",
+      "track_name": "ÆROTHEWORLD (Audio)",
+      "classification_seed": 2591904677,
+      "reference_image": "style_ref\\imgs\\Minimalist Dystopian Highway Abstraction.png",
+      "request": {
+        "display_name": "ÆROTHEWORLD (Audio) - SynthSplat",
+        "model": "marble-1.1",
+        "world_prompt": {
+          "type": "image",
+          "image_prompt": {
+            "source": "media_asset",
+            "media_asset_id": "f088bf46-c3ef-4c81-969e-ba2007132b98"
+          },
+          "text_prompt": "Song-specific direction for 'ÆROTHEWORLD (Audio)': Build a symmetrical subterranean transit nave with a crimson central axis and towering geometric pylons. The analysis indicates genre electronic (55%), mood party, and instrumentation female vocalists; leading tags are electronic, electro, dance, electronica, House. Let those qualities control spatial rhythm, density, with a laser vermillion, saturated amber, and sharp xenon-white accent palette. Make this world visually distinct for this song. Base visual specification: Visual Direction Spec Sheet: Geometric Color-Field Neo-Noir 1. Style Definition & Creative Philosophy Geometric Color-Field Neo-Noir is a reductive architectural aesthetic that synthesizes Mark Rothko’s luminous atmospheric color fields, Piet Mondrian’s orthogonal grid discipline, and cyberpunk/neo-noir worldbuilding. The aesthetic intentionally rejects high-frequency video game clutter, photorealistic texture noise, and figurative distraction in favor of monumental geometric mass, high-contrast chiaroscuro, and breathing planes of self-illuminating color. 2. Core Visual Rules & Constraints Strict Non-Figurative Policy: Strictly zero humans, crowds, drivers, or characters. The city itself is the sole protagonist. Reductive Geometry over Micro-Detail: Architecture is deconstructed into massive rectangular slabs, stepped ziggurat blocks, and clean linear perspective axes. Impressionistic Environmental Layer: Details exist only as restrained visual cues: Concentric circular ripple rings on flat dark puddles. Diffused circular halos from isolated sodium streetlamps. Abstract vertical neon sign bars and rectangular glyphs without readable brand logos. Subtle vertical rain streaks catching directional rim light. Absence of Diffuse Ambient Light: Deep, uncompromised negative space (#000000) anchors every frame, allowing linear neon vectors and color fields to achieve maximum luminance. 3. Color Architecture & Palette Matrix | Role | Color Name | Hex Code",
+          "disable_recaption": true
+        },
+        "tags": [
+          "electronic",
+          "electro",
+          "dance",
+          "electronica",
+          "house"
+        ],
+        "permission": {
+          "public": false
+        }
+      },
+      "operation": {
+        "operation_id": "76315573-8622-492d-87fe-194a2dd1d3bb",
+        "created_at": "2026-08-18T05:09:54Z",
+        "updated_at": "2026-08-18T05:14:52Z",
+        "expires_at": "2026-08-18T08:09:54Z",
+        "done": true,
+        "error": null,
+        "metadata": {
+          "progress": {
+            "status": "SUCCEEDED",
+            "description": "World generation completed successfully"
+          },
+          "world_id": "54ae933a-6da7-4560-bda4-dd9f02a8ed7c",
+          "operation_type": "world_generation",
+          "public_model_name": "marble-1.1"
+        },
+        "response": {
+          "world_id": "54ae933a-6da7-4560-bda4-dd9f02a8ed7c",
+          "display_name": "",
+          "tags": null,
+          "assets": {
+            "mesh": {
+              "collider_mesh_url": "https://cdn.marble.worldlabs.ai/54ae933a-6da7-4560-bda4-dd9f02a8ed7c/d999df05.glb",
+              "hq_mesh_url": null,
+              "full_res_mesh_url": null
+            },
+            "imagery": {
+              "pano_url": "https://cdn.marble.worldlabs.ai/54ae933a-6da7-4560-bda4-dd9f02a8ed7c/9a2b8350-effc-41f2-b948-47cc686c7e6d_panos/rgb_0.png"
+            },
+            "splats": {
+              "spz_urls": {
+                "500k": "https://cdn.marble.worldlabs.ai/54ae933a-6da7-4560-bda4-dd9f02a8ed7c/7ca387cb-37ac-4f0f-9135-fb91560cb44e_ceramic_500k.spz",
+                "100k": "https://cdn.marble.worldlabs.ai/54ae933a-6da7-4560-bda4-dd9f02a8ed7c/80d206f7-f7f3-4fe0-8548-a7fc7c74c902_dust_100k.spz",
+                "150k": "https://cdn.marble.worldlabs.ai/54ae933a-6da7-4560-bda4-dd9f02a8ed7c/2c5f37ef-46cd-4bfb-95e9-b60af1126020_ceramic_150k.spz",
+                "full_res": "https://cdn.marble.worldlabs.ai/54ae933a-6da7-4560-bda4-dd9f02a8ed7c/50874559-9c84-4562-b3c2-7ed8bdb512ed_ceramic.spz"
+              },
+              "semantics_metadata": {
+                "metric_scale_factor": 0.85989153,
+                "ground_plane_offset": 0.495937
+              }
+            },
+            "thumbnail_url": "https://cdn.marble.worldlabs.ai/54ae933a-6da7-4560-bda4-dd9f02a8ed7c/a8edebe0-9ee8-4664-af7c-ebb2cfdabae7_sand_mpi/thumbnail.webp",
+            "caption": "Song-specific direction for 'ÆROTHEWORLD (Audio)': Build a symmetrical subterranean transit nave with a crimson central axis and towering geometric pylons. The analysis indicates genre electronic (55%), mood party, and instrumentation female vocalists; leading tags are electronic, electro, dance, electronica, House. Let those qualities control spatial rhythm, density, with a laser vermillion, saturated amber, and sharp xenon-white accent palette. Make this world visually distinct for this song. Base visual specification: Visual Direction Spec Sheet: Geometric Color-Field Neo-Noir 1. Style Definition & Creative Philosophy Geometric Color-Field Neo-Noir is a reductive architectural aesthetic that synthesizes Mark Rothko’s luminous atmospheric color fields, Piet Mondrian’s orthogonal grid discipline, and cyberpunk/neo-noir worldbuilding. The aesthetic intentionally rejects high-frequency video game clutter, photorealistic texture noise, and figurative distraction in favor of monumental geometric mass, high-contrast chiaroscuro, and breathing planes of self-illuminating color. 2. Core Visual Rules & Constraints Strict Non-Figurative Policy: Strictly zero humans, crowds, drivers, or characters. The city itself is the sole protagonist. Reductive Geometry over Micro-Detail: Architecture is deconstructed into massive rectangular slabs, stepped ziggurat blocks, and clean linear perspective axes. Impressionistic Environmental Layer: Details exist only as restrained visual cues: Concentric circular ripple rings on flat dark puddles. Diffused circular halos from isolated sodium streetlamps. Abstract vertical neon sign bars and rectangular glyphs without readable brand logos. Subtle vertical rain streaks catching directional rim light. Absence of Diffuse Ambient Light: Deep, uncompromised negative space (#000000) anchors every frame, allowing linear neon vectors and color fields to achieve maximum luminance. 3. Color Architecture & Palette Matrix | Role | Color Name | Hex Code"
+          },
+          "created_at": null,
+          "updated_at": null,
+          "permission": {
+            "public": false,
+            "allowed_readers": [],
+            "allowed_writers": [],
+            "allow_id_access": false
+          },
+          "world_prompt": null,
+          "world_marble_url": "https://marble.worldlabs.ai/world/54ae933a-6da7-4560-bda4-dd9f02a8ed7c",
+          "model": null
+        },
+        "cost": {
+          "total_credits": 1580,
+          "line_items": [
+            {
+              "name": "Pano generation (image, non-pano)",
+              "credits": 80
+            },
+            {
+              "name": "World generation",
+              "credits": 1500
+            }
+          ]
+        }
+      },
+      "world": {
+        "world_id": "54ae933a-6da7-4560-bda4-dd9f02a8ed7c",
+        "display_name": "",
+        "tags": null,
+        "assets": {
+          "mesh": {
+            "collider_mesh_url": "https://cdn.marble.worldlabs.ai/54ae933a-6da7-4560-bda4-dd9f02a8ed7c/d999df05.glb",
+            "hq_mesh_url": null,
+            "full_res_mesh_url": null
+          },
+          "imagery": {
+            "pano_url": "https://cdn.marble.worldlabs.ai/54ae933a-6da7-4560-bda4-dd9f02a8ed7c/9a2b8350-effc-41f2-b948-47cc686c7e6d_panos/rgb_0.png"
+          },
+          "splats": {
+            "spz_urls": {
+              "500k": "https://cdn.marble.worldlabs.ai/54ae933a-6da7-4560-bda4-dd9f02a8ed7c/7ca387cb-37ac-4f0f-9135-fb91560cb44e_ceramic_500k.spz",
+              "100k": "https://cdn.marble.worldlabs.ai/54ae933a-6da7-4560-bda4-dd9f02a8ed7c/80d206f7-f7f3-4fe0-8548-a7fc7c74c902_dust_100k.spz",
+              "150k": "https://cdn.marble.worldlabs.ai/54ae933a-6da7-4560-bda4-dd9f02a8ed7c/2c5f37ef-46cd-4bfb-95e9-b60af1126020_ceramic_150k.spz",
+              "full_res": "https://cdn.marble.worldlabs.ai/54ae933a-6da7-4560-bda4-dd9f02a8ed7c/50874559-9c84-4562-b3c2-7ed8bdb512ed_ceramic.spz"
+            },
+            "semantics_metadata": {
+              "metric_scale_factor": 0.85989153,
+              "ground_plane_offset": 0.495937
+            }
+          },
+          "thumbnail_url": "https://cdn.marble.worldlabs.ai/54ae933a-6da7-4560-bda4-dd9f02a8ed7c/a8edebe0-9ee8-4664-af7c-ebb2cfdabae7_sand_mpi/thumbnail.webp",
+          "caption": "Song-specific direction for 'ÆROTHEWORLD (Audio)': Build a symmetrical subterranean transit nave with a crimson central axis and towering geometric pylons. The analysis indicates genre electronic (55%), mood party, and instrumentation female vocalists; leading tags are electronic, electro, dance, electronica, House. Let those qualities control spatial rhythm, density, with a laser vermillion, saturated amber, and sharp xenon-white accent palette. Make this world visually distinct for this song. Base visual specification: Visual Direction Spec Sheet: Geometric Color-Field Neo-Noir 1. Style Definition & Creative Philosophy Geometric Color-Field Neo-Noir is a reductive architectural aesthetic that synthesizes Mark Rothko’s luminous atmospheric color fields, Piet Mondrian’s orthogonal grid discipline, and cyberpunk/neo-noir worldbuilding. The aesthetic intentionally rejects high-frequency video game clutter, photorealistic texture noise, and figurative distraction in favor of monumental geometric mass, high-contrast chiaroscuro, and breathing planes of self-illuminating color. 2. Core Visual Rules & Constraints Strict Non-Figurative Policy: Strictly zero humans, crowds, drivers, or characters. The city itself is the sole protagonist. Reductive Geometry over Micro-Detail: Architecture is deconstructed into massive rectangular slabs, stepped ziggurat blocks, and clean linear perspective axes. Impressionistic Environmental Layer: Details exist only as restrained visual cues: Concentric circular ripple rings on flat dark puddles. Diffused circular halos from isolated sodium streetlamps. Abstract vertical neon sign bars and rectangular glyphs without readable brand logos. Subtle vertical rain streaks catching directional rim light. Absence of Diffuse Ambient Light: Deep, uncompromised negative space (#000000) anchors every frame, allowing linear neon vectors and color fields to achieve maximum luminance. 3. Color Architecture & Palette Matrix | Role | Color Name | Hex Code"
+        },
+        "created_at": null,
+        "updated_at": null,
+        "permission": {
+          "public": false,
+          "allowed_readers": [],
+          "allowed_writers": [],
+          "allow_id_access": false
+        },
+        "world_prompt": null,
+        "world_marble_url": "https://marble.worldlabs.ai/world/54ae933a-6da7-4560-bda4-dd9f02a8ed7c",
+        "model": null
+      },
+      "downloaded": {
+        "world.spz": "preprocess\\worlds\\rotheworld-audio\\world.spz",
+        "panorama.png": "preprocess\\worlds\\rotheworld-audio\\panorama.png",
+        "thumbnail.png": "preprocess\\worlds\\rotheworld-audio\\thumbnail.png",
+        "world.json": "preprocess\\worlds\\rotheworld-audio\\world.json"
+      }
+    },
+    {
+      "track_id": "45903977",
+      "track_name": "fall in love (music video)",
+      "classification_seed": 3027364879,
+      "reference_image": "style_ref\\imgs\\Neo-Noir Industrial Corridor.png",
+      "request": {
+        "display_name": "fall in love (music video) - SynthSplat",
+        "model": "marble-1.1",
+        "world_prompt": {
+          "type": "image",
+          "image_prompt": {
+            "source": "media_asset",
+            "media_asset_id": "723aee31-7a9f-4397-8110-067b4964b853"
+          },
+          "text_prompt": "Song-specific direction for 'fall in love (music video)': Build a symmetrical subterranean transit nave with a crimson central axis and towering geometric pylons. The analysis indicates genre electronic (47%), mood party, and instrumentation female vocalists; leading tags are electronic, dance, House, electro, electronica. Let those qualities control spatial rhythm, density, with a laser vermillion, saturated amber, and sharp xenon-white accent palette. Make this world visually distinct for this song. Base visual specification: Visual Direction Spec Sheet: Geometric Color-Field Neo-Noir 1. Style Definition & Creative Philosophy Geometric Color-Field Neo-Noir is a reductive architectural aesthetic that synthesizes Mark Rothko’s luminous atmospheric color fields, Piet Mondrian’s orthogonal grid discipline, and cyberpunk/neo-noir worldbuilding. The aesthetic intentionally rejects high-frequency video game clutter, photorealistic texture noise, and figurative distraction in favor of monumental geometric mass, high-contrast chiaroscuro, and breathing planes of self-illuminating color. 2. Core Visual Rules & Constraints Strict Non-Figurative Policy: Strictly zero humans, crowds, drivers, or characters. The city itself is the sole protagonist. Reductive Geometry over Micro-Detail: Architecture is deconstructed into massive rectangular slabs, stepped ziggurat blocks, and clean linear perspective axes. Impressionistic Environmental Layer: Details exist only as restrained visual cues: Concentric circular ripple rings on flat dark puddles. Diffused circular halos from isolated sodium streetlamps. Abstract vertical neon sign bars and rectangular glyphs without readable brand logos. Subtle vertical rain streaks catching directional rim light. Absence of Diffuse Ambient Light: Deep, uncompromised negative space (#000000) anchors every frame, allowing linear neon vectors and color fields to achieve maximum luminance. 3. Color Architecture & Palette Matrix | Role | Color Name |",
+          "disable_recaption": true
+        },
+        "tags": [
+          "electronic",
+          "dance",
+          "house",
+          "electro",
+          "electronica"
+        ],
+        "permission": {
+          "public": false
+        }
+      },
+      "operation": {
+        "operation_id": "fbb72e36-f472-4173-9f09-740b02eedeb9",
+        "created_at": "2026-08-18T05:15:11Z",
+        "updated_at": "2026-08-18T05:22:29Z",
+        "expires_at": "2026-08-18T08:15:11Z",
+        "done": true,
+        "error": null,
+        "metadata": {
+          "progress": {
+            "status": "SUCCEEDED",
+            "description": "World generation completed successfully"
+          },
+          "world_id": "4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc",
+          "operation_type": "world_generation",
+          "public_model_name": "marble-1.1"
+        },
+        "response": {
+          "world_id": "4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc",
+          "display_name": "",
+          "tags": null,
+          "assets": {
+            "mesh": {
+              "collider_mesh_url": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/6ad2ab1e.glb",
+              "hq_mesh_url": null,
+              "full_res_mesh_url": null
+            },
+            "imagery": {
+              "pano_url": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/8d119aef-6659-4573-a527-db34ff00c145_panos/rgb_0.png"
+            },
+            "splats": {
+              "spz_urls": {
+                "500k": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/6614cc09-994d-4315-87dc-acbf67765545_ceramic_500k.spz",
+                "100k": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/1ba0dc62-c194-4f40-be6c-58f2f73ff156_dust_100k.spz",
+                "150k": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/96e0fa15-9a5d-4c99-8d0c-78297d0cd3a4_ceramic_150k.spz",
+                "full_res": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/aaa4ce05-c99a-494e-a083-089c19f7bbb1_ceramic.spz"
+              },
+              "semantics_metadata": {
+                "metric_scale_factor": 1.0157882,
+                "ground_plane_offset": 0.59366786
+              }
+            },
+            "thumbnail_url": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/b262f4c3-bdbb-4933-9a6a-cf7340c4bbca_sand_mpi/thumbnail.webp",
+            "caption": "Song-specific direction for 'fall in love (music video)': Build a symmetrical subterranean transit nave with a crimson central axis and towering geometric pylons. The analysis indicates genre electronic (47%), mood party, and instrumentation female vocalists; leading tags are electronic, dance, House, electro, electronica. Let those qualities control spatial rhythm, density, with a laser vermillion, saturated amber, and sharp xenon-white accent palette. Make this world visually distinct for this song. Base visual specification: Visual Direction Spec Sheet: Geometric Color-Field Neo-Noir 1. Style Definition & Creative Philosophy Geometric Color-Field Neo-Noir is a reductive architectural aesthetic that synthesizes Mark Rothko’s luminous atmospheric color fields, Piet Mondrian’s orthogonal grid discipline, and cyberpunk/neo-noir worldbuilding. The aesthetic intentionally rejects high-frequency video game clutter, photorealistic texture noise, and figurative distraction in favor of monumental geometric mass, high-contrast chiaroscuro, and breathing planes of self-illuminating color. 2. Core Visual Rules & Constraints Strict Non-Figurative Policy: Strictly zero humans, crowds, drivers, or characters. The city itself is the sole protagonist. Reductive Geometry over Micro-Detail: Architecture is deconstructed into massive rectangular slabs, stepped ziggurat blocks, and clean linear perspective axes. Impressionistic Environmental Layer: Details exist only as restrained visual cues: Concentric circular ripple rings on flat dark puddles. Diffused circular halos from isolated sodium streetlamps. Abstract vertical neon sign bars and rectangular glyphs without readable brand logos. Subtle vertical rain streaks catching directional rim light. Absence of Diffuse Ambient Light: Deep, uncompromised negative space (#000000) anchors every frame, allowing linear neon vectors and color fields to achieve maximum luminance. 3. Color Architecture & Palette Matrix | Role | Color Name |"
+          },
+          "created_at": null,
+          "updated_at": null,
+          "permission": {
+            "public": false,
+            "allowed_readers": [],
+            "allowed_writers": [],
+            "allow_id_access": false
+          },
+          "world_prompt": null,
+          "world_marble_url": "https://marble.worldlabs.ai/world/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc",
+          "model": null
+        },
+        "cost": {
+          "total_credits": 1580,
+          "line_items": [
+            {
+              "name": "Pano generation (image, non-pano)",
+              "credits": 80
+            },
+            {
+              "name": "World generation",
+              "credits": 1500
+            }
+          ]
+        }
+      },
+      "world": {
+        "world_id": "4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc",
+        "display_name": "",
+        "tags": null,
+        "assets": {
+          "mesh": {
+            "collider_mesh_url": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/6ad2ab1e.glb",
+            "hq_mesh_url": null,
+            "full_res_mesh_url": null
+          },
+          "imagery": {
+            "pano_url": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/8d119aef-6659-4573-a527-db34ff00c145_panos/rgb_0.png"
+          },
+          "splats": {
+            "spz_urls": {
+              "500k": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/6614cc09-994d-4315-87dc-acbf67765545_ceramic_500k.spz",
+              "100k": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/1ba0dc62-c194-4f40-be6c-58f2f73ff156_dust_100k.spz",
+              "150k": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/96e0fa15-9a5d-4c99-8d0c-78297d0cd3a4_ceramic_150k.spz",
+              "full_res": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/aaa4ce05-c99a-494e-a083-089c19f7bbb1_ceramic.spz"
+            },
+            "semantics_metadata": {
+              "metric_scale_factor": 1.0157882,
+              "ground_plane_offset": 0.59366786
+            }
+          },
+          "thumbnail_url": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/b262f4c3-bdbb-4933-9a6a-cf7340c4bbca_sand_mpi/thumbnail.webp",
+          "caption": "Song-specific direction for 'fall in love (music video)': Build a symmetrical subterranean transit nave with a crimson central axis and towering geometric pylons. The analysis indicates genre electronic (47%), mood party, and instrumentation female vocalists; leading tags are electronic, dance, House, electro, electronica. Let those qualities control spatial rhythm, density, with a laser vermillion, saturated amber, and sharp xenon-white accent palette. Make this world visually distinct for this song. Base visual specification: Visual Direction Spec Sheet: Geometric Color-Field Neo-Noir 1. Style Definition & Creative Philosophy Geometric Color-Field Neo-Noir is a reductive architectural aesthetic that synthesizes Mark Rothko’s luminous atmospheric color fields, Piet Mondrian’s orthogonal grid discipline, and cyberpunk/neo-noir worldbuilding. The aesthetic intentionally rejects high-frequency video game clutter, photorealistic texture noise, and figurative distraction in favor of monumental geometric mass, high-contrast chiaroscuro, and breathing planes of self-illuminating color. 2. Core Visual Rules & Constraints Strict Non-Figurative Policy: Strictly zero humans, crowds, drivers, or characters. The city itself is the sole protagonist. Reductive Geometry over Micro-Detail: Architecture is deconstructed into massive rectangular slabs, stepped ziggurat blocks, and clean linear perspective axes. Impressionistic Environmental Layer: Details exist only as restrained visual cues: Concentric circular ripple rings on flat dark puddles. Diffused circular halos from isolated sodium streetlamps. Abstract vertical neon sign bars and rectangular glyphs without readable brand logos. Subtle vertical rain streaks catching directional rim light. Absence of Diffuse Ambient Light: Deep, uncompromised negative space (#000000) anchors every frame, allowing linear neon vectors and color fields to achieve maximum luminance. 3. Color Architecture & Palette Matrix | Role | Color Name |"
+        },
+        "created_at": null,
+        "updated_at": null,
+        "permission": {
+          "public": false,
+          "allowed_readers": [],
+          "allowed_writers": [],
+          "allow_id_access": false
+        },
+        "world_prompt": null,
+        "world_marble_url": "https://marble.worldlabs.ai/world/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc",
+        "model": null
+      },
+      "downloaded": {
+        "world.spz": "preprocess\\worlds\\fall-in-love-music-video\\world.spz",
+        "panorama.png": "preprocess\\worlds\\fall-in-love-music-video\\panorama.png",
+        "thumbnail.png": "preprocess\\worlds\\fall-in-love-music-video\\thumbnail.png",
+        "world.json": "preprocess\\worlds\\fall-in-love-music-video\\world.json"
+      }
+    },
+    {
+      "track_id": "72221176",
+      "track_name": "HARDX (Official Audio)",
+      "classification_seed": 2362968755,
+      "reference_image": "style_ref\\imgs\\Neo-Noir Industrial Corridor.png",
+      "request": {
+        "display_name": "HARDX (Official Audio) - SynthSplat",
+        "model": "marble-1.1",
+        "world_prompt": {
+          "type": "image",
+          "image_prompt": {
+            "source": "media_asset",
+            "media_asset_id": "723aee31-7a9f-4397-8110-067b4964b853"
+          },
+          "text_prompt": "Song-specific direction for 'HARDX (Official Audio)': Build a vast industrial canal beneath suspended skybridges, still black water and slow luminous haze. The analysis indicates genre electronic (48%), mood chillout, and instrumentation female vocalists; leading tags are electronic, dance, electro, House, electronica. Let those qualities control spatial rhythm, density, with a ice cyan, phosphor emerald, and restrained amber accent palette. Make this world visually distinct for this song. Base visual specification: Visual Direction Spec Sheet: Geometric Color-Field Neo-Noir 1. Style Definition & Creative Philosophy Geometric Color-Field Neo-Noir is a reductive architectural aesthetic that synthesizes Mark Rothko’s luminous atmospheric color fields, Piet Mondrian’s orthogonal grid discipline, and cyberpunk/neo-noir worldbuilding. The aesthetic intentionally rejects high-frequency video game clutter, photorealistic texture noise, and figurative distraction in favor of monumental geometric mass, high-contrast chiaroscuro, and breathing planes of self-illuminating color. 2. Core Visual Rules & Constraints Strict Non-Figurative Policy: Strictly zero humans, crowds, drivers, or characters. The city itself is the sole protagonist. Reductive Geometry over Micro-Detail: Architecture is deconstructed into massive rectangular slabs, stepped ziggurat blocks, and clean linear perspective axes. Impressionistic Environmental Layer: Details exist only as restrained visual cues: Concentric circular ripple rings on flat dark puddles. Diffused circular halos from isolated sodium streetlamps. Abstract vertical neon sign bars and rectangular glyphs without readable brand logos. Subtle vertical rain streaks catching directional rim light. Absence of Diffuse Ambient Light: Deep, uncompromised negative space (#000000) anchors every frame, allowing linear neon vectors and color fields to achieve maximum luminance. 3. Color Architecture & Palette Matrix | Role | Color Name | Hex Code |",
+          "disable_recaption": true
+        },
+        "tags": [
+          "electronic",
+          "dance",
+          "electro",
+          "house",
+          "electronica"
+        ],
+        "permission": {
+          "public": false
+        }
+      },
+      "operation": {
+        "operation_id": "b4eba6a9-4fe6-436b-8ee2-172ac603488b",
+        "created_at": "2026-08-18T05:22:44Z",
+        "updated_at": "2026-08-18T05:27:48Z",
+        "expires_at": "2026-08-18T08:22:44Z",
+        "done": true,
+        "error": null,
+        "metadata": {
+          "progress": {
+            "status": "SUCCEEDED",
+            "description": "World generation completed successfully"
+          },
+          "world_id": "f8d595d5-9006-4413-a1e5-2b534854e2c9",
+          "operation_type": "world_generation",
+          "public_model_name": "marble-1.1"
+        },
+        "response": {
+          "world_id": "f8d595d5-9006-4413-a1e5-2b534854e2c9",
+          "display_name": "",
+          "tags": null,
+          "assets": {
+            "mesh": {
+              "collider_mesh_url": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/1231be08.glb",
+              "hq_mesh_url": null,
+              "full_res_mesh_url": null
+            },
+            "imagery": {
+              "pano_url": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/9c21b4ab-37f5-4d42-8dd9-bd4419bd1b27_panos/rgb_0.png"
+            },
+            "splats": {
+              "spz_urls": {
+                "500k": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/80bfaa93-aea1-4b3c-b624-2a0b5aa95096_ceramic_500k.spz",
+                "100k": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/e47e728c-81f2-4bfe-a162-d816205fe941_dust_100k.spz",
+                "150k": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/db0b11a0-f2f7-44ef-8526-58071ff69060_ceramic_150k.spz",
+                "full_res": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/68e14940-910a-4ca4-ae9d-c61385abacc3_ceramic.spz"
+              },
+              "semantics_metadata": {
+                "metric_scale_factor": 0.8974823,
+                "ground_plane_offset": 0.5018708
+              }
+            },
+            "thumbnail_url": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/feaa1348-0005-4481-a3a6-0b3a9fbbcec2_sand_mpi/thumbnail.webp",
+            "caption": "Song-specific direction for 'HARDX (Official Audio)': Build a vast industrial canal beneath suspended skybridges, still black water and slow luminous haze. The analysis indicates genre electronic (48%), mood chillout, and instrumentation female vocalists; leading tags are electronic, dance, electro, House, electronica. Let those qualities control spatial rhythm, density, with a ice cyan, phosphor emerald, and restrained amber accent palette. Make this world visually distinct for this song. Base visual specification: Visual Direction Spec Sheet: Geometric Color-Field Neo-Noir 1. Style Definition & Creative Philosophy Geometric Color-Field Neo-Noir is a reductive architectural aesthetic that synthesizes Mark Rothko’s luminous atmospheric color fields, Piet Mondrian’s orthogonal grid discipline, and cyberpunk/neo-noir worldbuilding. The aesthetic intentionally rejects high-frequency video game clutter, photorealistic texture noise, and figurative distraction in favor of monumental geometric mass, high-contrast chiaroscuro, and breathing planes of self-illuminating color. 2. Core Visual Rules & Constraints Strict Non-Figurative Policy: Strictly zero humans, crowds, drivers, or characters. The city itself is the sole protagonist. Reductive Geometry over Micro-Detail: Architecture is deconstructed into massive rectangular slabs, stepped ziggurat blocks, and clean linear perspective axes. Impressionistic Environmental Layer: Details exist only as restrained visual cues: Concentric circular ripple rings on flat dark puddles. Diffused circular halos from isolated sodium streetlamps. Abstract vertical neon sign bars and rectangular glyphs without readable brand logos. Subtle vertical rain streaks catching directional rim light. Absence of Diffuse Ambient Light: Deep, uncompromised negative space (#000000) anchors every frame, allowing linear neon vectors and color fields to achieve maximum luminance. 3. Color Architecture & Palette Matrix | Role | Color Name | Hex Code |"
+          },
+          "created_at": null,
+          "updated_at": null,
+          "permission": {
+            "public": false,
+            "allowed_readers": [],
+            "allowed_writers": [],
+            "allow_id_access": false
+          },
+          "world_prompt": null,
+          "world_marble_url": "https://marble.worldlabs.ai/world/f8d595d5-9006-4413-a1e5-2b534854e2c9",
+          "model": null
+        },
+        "cost": {
+          "total_credits": 1580,
+          "line_items": [
+            {
+              "name": "Pano generation (image, non-pano)",
+              "credits": 80
+            },
+            {
+              "name": "World generation",
+              "credits": 1500
+            }
+          ]
+        }
+      },
+      "world": {
+        "world_id": "f8d595d5-9006-4413-a1e5-2b534854e2c9",
+        "display_name": "",
+        "tags": null,
+        "assets": {
+          "mesh": {
+            "collider_mesh_url": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/1231be08.glb",
+            "hq_mesh_url": null,
+            "full_res_mesh_url": null
+          },
+          "imagery": {
+            "pano_url": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/9c21b4ab-37f5-4d42-8dd9-bd4419bd1b27_panos/rgb_0.png"
+          },
+          "splats": {
+            "spz_urls": {
+              "500k": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/80bfaa93-aea1-4b3c-b624-2a0b5aa95096_ceramic_500k.spz",
+              "100k": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/e47e728c-81f2-4bfe-a162-d816205fe941_dust_100k.spz",
+              "150k": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/db0b11a0-f2f7-44ef-8526-58071ff69060_ceramic_150k.spz",
+              "full_res": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/68e14940-910a-4ca4-ae9d-c61385abacc3_ceramic.spz"
+            },
+            "semantics_metadata": {
+              "metric_scale_factor": 0.8974823,
+              "ground_plane_offset": 0.5018708
+            }
+          },
+          "thumbnail_url": "https://cdn.marble.worldlabs.ai/f8d595d5-9006-4413-a1e5-2b534854e2c9/feaa1348-0005-4481-a3a6-0b3a9fbbcec2_sand_mpi/thumbnail.webp",
+          "caption": "Song-specific direction for 'HARDX (Official Audio)': Build a vast industrial canal beneath suspended skybridges, still black water and slow luminous haze. The analysis indicates genre electronic (48%), mood chillout, and instrumentation female vocalists; leading tags are electronic, dance, electro, House, electronica. Let those qualities control spatial rhythm, density, with a ice cyan, phosphor emerald, and restrained amber accent palette. Make this world visually distinct for this song. Base visual specification: Visual Direction Spec Sheet: Geometric Color-Field Neo-Noir 1. Style Definition & Creative Philosophy Geometric Color-Field Neo-Noir is a reductive architectural aesthetic that synthesizes Mark Rothko’s luminous atmospheric color fields, Piet Mondrian’s orthogonal grid discipline, and cyberpunk/neo-noir worldbuilding. The aesthetic intentionally rejects high-frequency video game clutter, photorealistic texture noise, and figurative distraction in favor of monumental geometric mass, high-contrast chiaroscuro, and breathing planes of self-illuminating color. 2. Core Visual Rules & Constraints Strict Non-Figurative Policy: Strictly zero humans, crowds, drivers, or characters. The city itself is the sole protagonist. Reductive Geometry over Micro-Detail: Architecture is deconstructed into massive rectangular slabs, stepped ziggurat blocks, and clean linear perspective axes. Impressionistic Environmental Layer: Details exist only as restrained visual cues: Concentric circular ripple rings on flat dark puddles. Diffused circular halos from isolated sodium streetlamps. Abstract vertical neon sign bars and rectangular glyphs without readable brand logos. Subtle vertical rain streaks catching directional rim light. Absence of Diffuse Ambient Light: Deep, uncompromised negative space (#000000) anchors every frame, allowing linear neon vectors and color fields to achieve maximum luminance. 3. Color Architecture & Palette Matrix | Role | Color Name | Hex Code |"
+        },
+        "created_at": null,
+        "updated_at": null,
+        "permission": {
+          "public": false,
+          "allowed_readers": [],
+          "allowed_writers": [],
+          "allow_id_access": false
+        },
+        "world_prompt": null,
+        "world_marble_url": "https://marble.worldlabs.ai/world/f8d595d5-9006-4413-a1e5-2b534854e2c9",
+        "model": null
+      },
+      "downloaded": {
+        "world.spz": "preprocess\\worlds\\hardx-official-audio\\world.spz",
+        "panorama.png": "preprocess\\worlds\\hardx-official-audio\\panorama.png",
+        "thumbnail.png": "preprocess\\worlds\\hardx-official-audio\\thumbnail.png",
+        "world.json": "preprocess\\worlds\\hardx-official-audio\\world.json"
+      }
+    },
+    {
+      "track_id": "223026675",
+      "track_name": "yaego, kučka - ketamina",
+      "classification_seed": 2150147330,
+      "reference_image": "style_ref\\imgs\\Geometric Dystopian Canal At Night.png",
+      "request": {
+        "display_name": "yaego, kučka - ketamina - SynthSplat",
+        "model": "marble-1.1",
+        "world_prompt": {
+          "type": "image",
+          "image_prompt": {
+            "source": "media_asset",
+            "media_asset_id": "f378d6c6-5e6e-4d65-9148-af948d128965"
+          },
+          "text_prompt": "Song-specific direction for 'yaego, kučka - ketamina': Build a vast industrial canal beneath suspended skybridges, still black water and slow luminous haze. The analysis indicates genre electronic (40%), mood chillout, and instrumentation female vocalists; leading tags are electronic, ambient, dance, electronica, chillout. Let those qualities control spatial rhythm, density, with a ice cyan, phosphor emerald, and restrained amber accent palette. Make this world visually distinct for this song. Base visual specification: Visual Direction Spec Sheet: Geometric Color-Field Neo-Noir 1. Style Definition & Creative Philosophy Geometric Color-Field Neo-Noir is a reductive architectural aesthetic that synthesizes Mark Rothko’s luminous atmospheric color fields, Piet Mondrian’s orthogonal grid discipline, and cyberpunk/neo-noir worldbuilding. The aesthetic intentionally rejects high-frequency video game clutter, photorealistic texture noise, and figurative distraction in favor of monumental geometric mass, high-contrast chiaroscuro, and breathing planes of self-illuminating color. 2. Core Visual Rules & Constraints Strict Non-Figurative Policy: Strictly zero humans, crowds, drivers, or characters. The city itself is the sole protagonist. Reductive Geometry over Micro-Detail: Architecture is deconstructed into massive rectangular slabs, stepped ziggurat blocks, and clean linear perspective axes. Impressionistic Environmental Layer: Details exist only as restrained visual cues: Concentric circular ripple rings on flat dark puddles. Diffused circular halos from isolated sodium streetlamps. Abstract vertical neon sign bars and rectangular glyphs without readable brand logos. Subtle vertical rain streaks catching directional rim light. Absence of Diffuse Ambient Light: Deep, uncompromised negative space (#000000) anchors every frame, allowing linear neon vectors and color fields to achieve maximum luminance. 3. Color Architecture & Palette Matrix | Role | Color Name | Hex Code |",
+          "disable_recaption": true
+        },
+        "tags": [
+          "electronic",
+          "ambient",
+          "dance",
+          "electronica",
+          "chillout"
+        ],
+        "permission": {
+          "public": false
+        }
+      },
+      "operation": {
+        "operation_id": "9d448256-d013-40d9-910b-f3faff9e9642",
+        "created_at": "2026-08-18T05:28:04Z",
+        "updated_at": "2026-08-18T05:33:33Z",
+        "expires_at": "2026-08-18T08:28:04Z",
+        "done": true,
+        "error": null,
+        "metadata": {
+          "progress": {
+            "status": "SUCCEEDED",
+            "description": "World generation completed successfully"
+          },
+          "world_id": "8fe3cb84-f227-4e46-847b-7240181ac3ac",
+          "operation_type": "world_generation",
+          "public_model_name": "marble-1.1"
+        },
+        "response": {
+          "world_id": "8fe3cb84-f227-4e46-847b-7240181ac3ac",
+          "display_name": "",
+          "tags": null,
+          "assets": {
+            "mesh": {
+              "collider_mesh_url": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/439bf7aa.glb",
+              "hq_mesh_url": null,
+              "full_res_mesh_url": null
+            },
+            "imagery": {
+              "pano_url": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/872d833b-6879-445a-8c23-20bdf183a898_panos/rgb_0.png"
+            },
+            "splats": {
+              "spz_urls": {
+                "500k": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/00452df5-3e35-4c2a-a6f1-65689651ffab_ceramic_500k.spz",
+                "100k": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/b023aafd-30d0-4414-8685-4f214b5e4359_dust_100k.spz",
+                "150k": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/cc98549b-d33d-4175-bbe0-947bb701522b_ceramic_150k.spz",
+                "full_res": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/5753317c-4d64-4634-80d9-5e29216ecfce_ceramic.spz"
+              },
+              "semantics_metadata": {
+                "metric_scale_factor": 0.1888379,
+                "ground_plane_offset": 0.13418545
+              }
+            },
+            "thumbnail_url": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/39ea7e73-5d30-4a36-b532-abb0f0e27f8a_sand_mpi/thumbnail.webp",
+            "caption": "Song-specific direction for 'yaego, kučka - ketamina': Build a vast industrial canal beneath suspended skybridges, still black water and slow luminous haze. The analysis indicates genre electronic (40%), mood chillout, and instrumentation female vocalists; leading tags are electronic, ambient, dance, electronica, chillout. Let those qualities control spatial rhythm, density, with a ice cyan, phosphor emerald, and restrained amber accent palette. Make this world visually distinct for this song. Base visual specification: Visual Direction Spec Sheet: Geometric Color-Field Neo-Noir 1. Style Definition & Creative Philosophy Geometric Color-Field Neo-Noir is a reductive architectural aesthetic that synthesizes Mark Rothko’s luminous atmospheric color fields, Piet Mondrian’s orthogonal grid discipline, and cyberpunk/neo-noir worldbuilding. The aesthetic intentionally rejects high-frequency video game clutter, photorealistic texture noise, and figurative distraction in favor of monumental geometric mass, high-contrast chiaroscuro, and breathing planes of self-illuminating color. 2. Core Visual Rules & Constraints Strict Non-Figurative Policy: Strictly zero humans, crowds, drivers, or characters. The city itself is the sole protagonist. Reductive Geometry over Micro-Detail: Architecture is deconstructed into massive rectangular slabs, stepped ziggurat blocks, and clean linear perspective axes. Impressionistic Environmental Layer: Details exist only as restrained visual cues: Concentric circular ripple rings on flat dark puddles. Diffused circular halos from isolated sodium streetlamps. Abstract vertical neon sign bars and rectangular glyphs without readable brand logos. Subtle vertical rain streaks catching directional rim light. Absence of Diffuse Ambient Light: Deep, uncompromised negative space (#000000) anchors every frame, allowing linear neon vectors and color fields to achieve maximum luminance. 3. Color Architecture & Palette Matrix | Role | Color Name | Hex Code |"
+          },
+          "created_at": null,
+          "updated_at": null,
+          "permission": {
+            "public": false,
+            "allowed_readers": [],
+            "allowed_writers": [],
+            "allow_id_access": false
+          },
+          "world_prompt": null,
+          "world_marble_url": "https://marble.worldlabs.ai/world/8fe3cb84-f227-4e46-847b-7240181ac3ac",
+          "model": null
+        },
+        "cost": {
+          "total_credits": 1580,
+          "line_items": [
+            {
+              "name": "Pano generation (image, non-pano)",
+              "credits": 80
+            },
+            {
+              "name": "World generation",
+              "credits": 1500
+            }
+          ]
+        }
+      },
+      "world": {
+        "world_id": "8fe3cb84-f227-4e46-847b-7240181ac3ac",
+        "display_name": "",
+        "tags": null,
+        "assets": {
+          "mesh": {
+            "collider_mesh_url": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/439bf7aa.glb",
+            "hq_mesh_url": null,
+            "full_res_mesh_url": null
+          },
+          "imagery": {
+            "pano_url": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/872d833b-6879-445a-8c23-20bdf183a898_panos/rgb_0.png"
+          },
+          "splats": {
+            "spz_urls": {
+              "500k": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/00452df5-3e35-4c2a-a6f1-65689651ffab_ceramic_500k.spz",
+              "100k": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/b023aafd-30d0-4414-8685-4f214b5e4359_dust_100k.spz",
+              "150k": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/cc98549b-d33d-4175-bbe0-947bb701522b_ceramic_150k.spz",
+              "full_res": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/5753317c-4d64-4634-80d9-5e29216ecfce_ceramic.spz"
+            },
+            "semantics_metadata": {
+              "metric_scale_factor": 0.1888379,
+              "ground_plane_offset": 0.13418545
+            }
+          },
+          "thumbnail_url": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/39ea7e73-5d30-4a36-b532-abb0f0e27f8a_sand_mpi/thumbnail.webp",
+          "caption": "Song-specific direction for 'yaego, kučka - ketamina': Build a vast industrial canal beneath suspended skybridges, still black water and slow luminous haze. The analysis indicates genre electronic (40%), mood chillout, and instrumentation female vocalists; leading tags are electronic, ambient, dance, electronica, chillout. Let those qualities control spatial rhythm, density, with a ice cyan, phosphor emerald, and restrained amber accent palette. Make this world visually distinct for this song. Base visual specification: Visual Direction Spec Sheet: Geometric Color-Field Neo-Noir 1. Style Definition & Creative Philosophy Geometric Color-Field Neo-Noir is a reductive architectural aesthetic that synthesizes Mark Rothko’s luminous atmospheric color fields, Piet Mondrian’s orthogonal grid discipline, and cyberpunk/neo-noir worldbuilding. The aesthetic intentionally rejects high-frequency video game clutter, photorealistic texture noise, and figurative distraction in favor of monumental geometric mass, high-contrast chiaroscuro, and breathing planes of self-illuminating color. 2. Core Visual Rules & Constraints Strict Non-Figurative Policy: Strictly zero humans, crowds, drivers, or characters. The city itself is the sole protagonist. Reductive Geometry over Micro-Detail: Architecture is deconstructed into massive rectangular slabs, stepped ziggurat blocks, and clean linear perspective axes. Impressionistic Environmental Layer: Details exist only as restrained visual cues: Concentric circular ripple rings on flat dark puddles. Diffused circular halos from isolated sodium streetlamps. Abstract vertical neon sign bars and rectangular glyphs without readable brand logos. Subtle vertical rain streaks catching directional rim light. Absence of Diffuse Ambient Light: Deep, uncompromised negative space (#000000) anchors every frame, allowing linear neon vectors and color fields to achieve maximum luminance. 3. Color Architecture & Palette Matrix | Role | Color Name | Hex Code |"
+        },
+        "created_at": null,
+        "updated_at": null,
+        "permission": {
+          "public": false,
+          "allowed_readers": [],
+          "allowed_writers": [],
+          "allow_id_access": false
+        },
+        "world_prompt": null,
+        "world_marble_url": "https://marble.worldlabs.ai/world/8fe3cb84-f227-4e46-847b-7240181ac3ac",
+        "model": null
+      },
+      "downloaded": {
+        "world.spz": "preprocess\\worlds\\yaego-ku-ka-ketamina\\world.spz",
+        "panorama.png": "preprocess\\worlds\\yaego-ku-ka-ketamina\\panorama.png",
+        "thumbnail.png": "preprocess\\worlds\\yaego-ku-ka-ketamina\\thumbnail.png",
+        "world.json": "preprocess\\worlds\\yaego-ku-ka-ketamina\\world.json"
+      }
+    }
+  ]
+}

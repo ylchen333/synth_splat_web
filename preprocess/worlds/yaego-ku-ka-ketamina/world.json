@@ -1,0 +1,40 @@
+{
+  "world_id": "8fe3cb84-f227-4e46-847b-7240181ac3ac",
+  "display_name": "",
+  "tags": null,
+  "assets": {
+    "mesh": {
+      "collider_mesh_url": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/439bf7aa.glb",
+      "hq_mesh_url": null,
+      "full_res_mesh_url": null
+    },
+    "imagery": {
+      "pano_url": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/872d833b-6879-445a-8c23-20bdf183a898_panos/rgb_0.png"
+    },
+    "splats": {
+      "spz_urls": {
+        "500k": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/00452df5-3e35-4c2a-a6f1-65689651ffab_ceramic_500k.spz",
+        "100k": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/b023aafd-30d0-4414-8685-4f214b5e4359_dust_100k.spz",
+        "150k": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/cc98549b-d33d-4175-bbe0-947bb701522b_ceramic_150k.spz",
+        "full_res": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/5753317c-4d64-4634-80d9-5e29216ecfce_ceramic.spz"
+      },
+      "semantics_metadata": {
+        "metric_scale_factor": 0.1888379,
+        "ground_plane_offset": 0.13418545
+      }
+    },
+    "thumbnail_url": "https://cdn.marble.worldlabs.ai/8fe3cb84-f227-4e46-847b-7240181ac3ac/39ea7e73-5d30-4a36-b532-abb0f0e27f8a_sand_mpi/thumbnail.webp",
+    "caption": "Song-specific direction for 'yaego, kučka - ketamina': Build a vast industrial canal beneath suspended skybridges, still black water and slow luminous haze. The analysis indicates genre electronic (40%), mood chillout, and instrumentation female vocalists; leading tags are electronic, ambient, dance, electronica, chillout. Let those qualities control spatial rhythm, density, with a ice cyan, phosphor emerald, and restrained amber accent palette. Make this world visually distinct for this song. Base visual specification: Visual Direction Spec Sheet: Geometric Color-Field Neo-Noir 1. Style Definition & Creative Philosophy Geometric Color-Field Neo-Noir is a reductive architectural aesthetic that synthesizes Mark Rothko’s luminous atmospheric color fields, Piet Mondrian’s orthogonal grid discipline, and cyberpunk/neo-noir worldbuilding. The aesthetic intentionally rejects high-frequency video game clutter, photorealistic texture noise, and figurative distraction in favor of monumental geometric mass, high-contrast chiaroscuro, and breathing planes of self-illuminating color. 2. Core Visual Rules & Constraints Strict Non-Figurative Policy: Strictly zero humans, crowds, drivers, or characters. The city itself is the sole protagonist. Reductive Geometry over Micro-Detail: Architecture is deconstructed into massive rectangular slabs, stepped ziggurat blocks, and clean linear perspective axes. Impressionistic Environmental Layer: Details exist only as restrained visual cues: Concentric circular ripple rings on flat dark puddles. Diffused circular halos from isolated sodium streetlamps. Abstract vertical neon sign bars and rectangular glyphs without readable brand logos. Subtle vertical rain streaks catching directional rim light. Absence of Diffuse Ambient Light: Deep, uncompromised negative space (#000000) anchors every frame, allowing linear neon vectors and color fields to achieve maximum luminance. 3. Color Architecture & Palette Matrix | Role | Color Name | Hex Code |"
+  },
+  "created_at": null,
+  "updated_at": null,
+  "permission": {
+    "public": false,
+    "allowed_readers": [],
+    "allowed_writers": [],
+    "allow_id_access": false
+  },
+  "world_prompt": null,
+  "world_marble_url": "https://marble.worldlabs.ai/world/8fe3cb84-f227-4e46-847b-7240181ac3ac",
+  "model": null
+}

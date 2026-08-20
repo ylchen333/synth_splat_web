@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DJ_PLAYLISTS Version="1.0.0">
+  <PRODUCT Name="rekordbox" Version="7.2.17" Company="AlphaTheta"/>
+  <COLLECTION Entries="37">
+    <TRACK TrackID="139001941" Name="ÆROTHEWORLD (Audio)" Artist="" Composer=""
+           Album="" Grouping="" Genre="" Kind="MP3 File" Size="4605629"
+           TotalTime="191" DiscNumber="0" TrackNumber="0" Year="0" AverageBpm="116.58"
+           DateAdded="2026-08-17" BitRate="1411" SampleRate="44100" Comments=""
+           PlayCount="0" Rating="0" Location="file://localhost/C:/Users/lorie/Downloads/%c3%86ROTHEWORLD%20(Audio).mp3"
+           Remixer="" Tonality="Gm" Label="" Mix="">
+      <TEMPO Inizio="0.119" Bpm="116.58" Metro="4/4" Battito="4"/>
+    </TRACK>
+    <TRACK TrackID="45903977" Name="fall in love (music video)" Artist=""
+           Composer="" Album="" Grouping="" Genre="" Kind="MP3 File" Size="2851175"
+           TotalTime="177" DiscNumber="0" TrackNumber="0" Year="0" AverageBpm="125.00"
+           DateAdded="2026-08-17" BitRate="1411" SampleRate="44100" Comments=""
+           PlayCount="1" Rating="0" Location="file://localhost/C:/Users/lorie/Downloads/fall%20in%20love%20(music%20video).mp3"
+           Remixer="" Tonality="Am" Label="" Mix="">
+      <TEMPO Inizio="0.084" Bpm="125.00" Metro="4/4" Battito="3"/>
+    </TRACK>
+    <TRACK TrackID="72221176" Name="HARDX (Official Audio)" Artist="" Composer=""
+           Album="" Grouping="" Genre="" Kind="MP3 File" Size="4707193"
+           TotalTime="196" DiscNumber="0" TrackNumber="0" Year="0" AverageBpm="127.71"
+           DateAdded="2026-08-17" BitRate="1411" SampleRate="44100" Comments=""
+           PlayCount="0" Rating="0" Location="file://localhost/C:/Users/lorie/Downloads/HARDX%20(Official%20Audio).mp3"
+           Remixer="" Tonality="Ebm" Label="" Mix="">
+      <TEMPO Inizio="0.451" Bpm="127.71" Metro="4/4" Battito="3"/>
+    </TRACK>
+    <TRACK TrackID="223026675" Name="yaego, kučka - ketamina" Artist=""
+           Composer="" Album="" Grouping="" Genre="" Kind="MP3 File" Size="6492088"
+           TotalTime="270" DiscNumber="0" TrackNumber="0" Year="0" AverageBpm="121.46"
+           DateAdded="2026-08-17" BitRate="1411" SampleRate="44100" Comments=""
+           PlayCount="0" Rating="0" Location="file://localhost/C:/Users/lorie/Downloads/yaego,%20ku%c4%8dka%20-%20ketamina.mp3"
+           Remixer="" Tonality="Cm" Label="" Mix="">
+      <TEMPO Inizio="0.255" Bpm="121.46" Metro="4/4" Battito="1"/>
+    </TRACK>
+  </COLLECTION>
+  <PLAYLISTS>
+    <NODE Type="0" Name="ROOT" Count="1">
+      <NODE Name="CUE Analysis Playlist" Type="1" KeyType="0" Entries="0"/>
+    </NODE>
+  </PLAYLISTS>
+</DJ_PLAYLISTS>

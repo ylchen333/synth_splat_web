@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\lorie\\Documents\\projects\\synth_splat_web\\preprocess\\yaego_others_sample.xml",
+  "summary": {
+    "tracks": 4,
+    "analyzed": 4,
+    "missing": 0,
+    "failed": 0
+  },
+  "tracks": [
+    {
+      "id": "139001941",
+      "name": "ÆROTHEWORLD (Audio)",
+      "artist": "",
+      "album": "",
+      "genre": "",
+      "comments": "",
+      "duration_seconds": 191.0,
+      "rekordbox": {
+        "bpm": 116.58,
+        "key": "Gm",
+        "rating": 0,
+        "play_count": 0,
+        "tempos": [
+          {
+            "start": 0.119,
+            "bpm": 116.58,
+            "meter": "4/4",
+            "beat": 4
+          }
+        ]
+      },
+      "source": {
+        "location": "file://localhost/C:/Users/lorie/Downloads/%c3%86ROTHEWORLD%20(Audio).mp3",
+        "path": "C:\\Users\\lorie\\Downloads\\ÆROTHEWORLD (Audio).mp3",
+        "exists": true
+      },
+      "classification": {
+        "genre": {
+          "label": "electronic",
+          "confidence": 0.5548670291900635
+        },
+        "mood": {
+          "label": "party",
+          "confidence": 0.019819073379039764
+        },
+        "instrument": {
+          "label": "female vocalists",
+          "confidence": 0.020379552617669106
+        },
+        "top_tags": [
+          {
+            "label": "electronic",
+            "confidence": 0.5548670291900635
+          },
+          {
+            "label": "electro",
+            "confidence": 0.282002717256546
+          },
+          {
+            "label": "dance",
+            "confidence": 0.19296714663505554
+          },
+          {
+            "label": "electronica",
+            "confidence": 0.1357433795928955
+          },
+          {
+            "label": "House",
+            "confidence": 0.10617858916521072
+          },
+          {
+            "label": "experimental",
+            "confidence": 0.05526522547006607
+          },
+          {
+            "label": "indie",
+            "confidence": 0.04542428255081177
+          },
+          {
+            "label": "rock",
+            "confidence": 0.03820715844631195
+          },
+          {
+            "label": "pop",
+            "confidence": 0.033283621072769165
+          },
+          {
+            "label": "alternative",
+            "confidence": 0.02832685224711895
+          }
+        ],
+        "model": "MSD MusiCNN"
+      },
+      "status": "analyzed"
+    },
+    {
+      "id": "45903977",
+      "name": "fall in love (music video)",
+      "artist": "",
+      "album": "",
+      "genre": "",
+      "comments": "",
+      "duration_seconds": 177.0,
+      "rekordbox": {
+        "bpm": 125.0,
+        "key": "Am",
+        "rating": 0,
+        "play_count": 1,
+        "tempos": [
+          {
+            "start": 0.084,
+            "bpm": 125.0,
+            "meter": "4/4",
+            "beat": 3
+          }
+        ]
+      },
+      "source": {
+        "location": "file://localhost/C:/Users/lorie/Downloads/fall%20in%20love%20(music%20video).mp3",
+        "path": "C:\\Users\\lorie\\Downloads\\fall in love (music video).mp3",
+        "exists": true
+      },
+      "classification": {
+        "genre": {
+          "label": "electronic",
+          "confidence": 0.4739342927932739
+        },
+        "mood": {
+          "label": "party",
+          "confidence": 0.021314362064003944
+        },
+        "instrument": {
+          "label": "female vocalists",
+          "confidence": 0.032527856528759
+        },
+        "top_tags": [
+          {
+            "label": "electronic",
+            "confidence": 0.4739342927932739
+          },
+          {
+            "label": "dance",
+            "confidence": 0.3905436396598816
+          },
+          {
+            "label": "House",
+            "confidence": 0.1436203569173813
+          },
+          {
+            "label": "electro",
+            "confidence": 0.137981116771698
+          },
+          {
+            "label": "electronica",
+            "confidence": 0.11237118393182755
+          },
+          {
+            "label": "pop",
+            "confidence": 0.03470627963542938
+          },
+          {
+            "label": "experimental",
+            "confidence": 0.03316632658243179
+          },
+          {
+            "label": "female vocalists",
+            "confidence": 0.032527856528759
+          },
+          {
+            "label": "ambient",
+            "confidence": 0.029864557087421417
+          },
+          {
+            "label": "rock",
+            "confidence": 0.02346676215529442
+          }
+        ],
+        "model": "MSD MusiCNN"
+      },
+      "status": "analyzed"
+    },
+    {
+      "id": "72221176",
+      "name": "HARDX (Official Audio)",
+      "artist": "",
+      "album": "",
+      "genre": "",
+      "comments": "",
+      "duration_seconds": 196.0,
+      "rekordbox": {
+        "bpm": 127.71,
+        "key": "Ebm",
+        "rating": 0,
+        "play_count": 0,
+        "tempos": [
+          {
+            "start": 0.451,
+            "bpm": 127.71,
+            "meter": "4/4",
+            "beat": 3
+          }
+        ]
+      },
+      "source": {
+        "location": "file://localhost/C:/Users/lorie/Downloads/HARDX%20(Official%20Audio).mp3",
+        "path": "C:\\Users\\lorie\\Downloads\\HARDX (Official Audio).mp3",
+        "exists": true
+      },
+      "classification": {
+        "genre": {
+          "label": "electronic",
+          "confidence": 0.4811927378177643
+        },
+        "mood": {
+          "label": "chillout",
+          "confidence": 0.029416648671030998
+        },
+        "instrument": {
+          "label": "female vocalists",
+          "confidence": 0.03739740327000618
+        },
+        "top_tags": [
+          {
+            "label": "electronic",
+            "confidence": 0.4811927378177643
+          },
+          {
+            "label": "dance",
+            "confidence": 0.2628614604473114
+          },
+          {
+            "label": "electro",
+            "confidence": 0.20373086631298065
+          },
+          {
+            "label": "House",
+            "confidence": 0.13601180911064148
+          },
+          {
+            "label": "electronica",
+            "confidence": 0.11714109033346176
+          },
+          {
+            "label": "pop",
+            "confidence": 0.05275055021047592
+          },
+          {
+            "label": "experimental",
+            "confidence": 0.05157727003097534
+          },
+          {
+            "label": "female vocalists",
+            "confidence": 0.03739740327000618
+          },
+          {
+            "label": "Hip-Hop",
+            "confidence": 0.03582080453634262
+          },
+          {
+            "label": "ambient",
+            "confidence": 0.03536069393157959
+          }
+        ],
+        "model": "MSD MusiCNN"
+      },
+      "status": "analyzed"
+    },
+    {
+      "id": "223026675",
+      "name": "yaego, kučka - ketamina",
+      "artist": "",
+      "album": "",
+      "genre": "",
+      "comments": "",
+      "duration_seconds": 270.0,
+      "rekordbox": {
+        "bpm": 121.46,
+        "key": "Cm",
+        "rating": 0,
+        "play_count": 0,
+        "tempos": [
+          {
+            "start": 0.255,
+            "bpm": 121.46,
+            "meter": "4/4",
+            "beat": 1
+          }
+        ]
+      },
+      "source": {
+        "location": "file://localhost/C:/Users/lorie/Downloads/yaego,%20ku%c4%8dka%20-%20ketamina.mp3",
+        "path": "C:\\Users\\lorie\\Downloads\\yaego, kučka - ketamina.mp3",
+        "exists": true
+      },
+      "classification": {
+        "genre": {
+          "label": "electronic",
+          "confidence": 0.39666858315467834
+        },
+        "mood": {
+          "label": "chillout",
+          "confidence": 0.08785593509674072
+        },
+        "instrument": {
+          "label": "female vocalists",
+          "confidence": 0.06257397681474686
+        },
+        "top_tags": [
+          {
+            "label": "electronic",
+            "confidence": 0.39666858315467834
+          },
+          {
+            "label": "ambient",
+            "confidence": 0.1785574108362198
+          },
+          {
+            "label": "dance",
+            "confidence": 0.13229726254940033
+          },
+          {
+            "label": "electronica",
+            "confidence": 0.11825425922870636
+          },
+          {
+            "label": "chillout",
+            "confidence": 0.08785593509674072
+          },
+          {
+            "label": "female vocalists",
+            "confidence": 0.06257397681474686
+          },
+          {
+            "label": "instrumental",
+            "confidence": 0.06149155646562576
+          },
+          {
+            "label": "pop",
+            "confidence": 0.060465727001428604
+          },
+          {
+            "label": "House",
+            "confidence": 0.05747053399682045
+          },
+          {
+            "label": "experimental",
+            "confidence": 0.05200852453708649
+          }
+        ],
+        "model": "MSD MusiCNN"
+      },
+      "status": "analyzed"
+    }
+  ]
+}

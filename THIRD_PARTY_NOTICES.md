@@ -2,10 +2,12 @@
 
 ## 3DGS Morphlab splat effects
 
-Portions of the splat displacement and fractal-field implementation in
-`viewer/index.html` are adapted from the `fractalBreathing` effect in
+The twist, multi-emitter, fractal/tessellation, palette, offset, and
+volumetric-kaleidoscope primitives isolated in `viewer/morph.js` are adapted
+from the splat-effects system in
 [VibrantNebula/3DGS_Morphlab](https://github.com/VibrantNebula/3DGS_Morphlab),
-branch `work/v0.5.55-hackathon-handoff`.
+branch `work/v0.5.55-hackathon-handoff`, revision
+`6fa766a661e7b2be54ae4dafc9b535d43fc0ff2c`.
 
 MIT License
 

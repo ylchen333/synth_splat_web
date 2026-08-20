@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "sh scripts/build-pages.sh",
+    "build": "node scripts/build-pages.mjs",
     "dev": "npm run build && wrangler pages dev dist"
   },
   "devDependencies": {

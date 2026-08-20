@@ -1,0 +1,40 @@
+{
+  "world_id": "4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc",
+  "display_name": "",
+  "tags": null,
+  "assets": {
+    "mesh": {
+      "collider_mesh_url": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/6ad2ab1e.glb",
+      "hq_mesh_url": null,
+      "full_res_mesh_url": null
+    },
+    "imagery": {
+      "pano_url": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/8d119aef-6659-4573-a527-db34ff00c145_panos/rgb_0.png"
+    },
+    "splats": {
+      "spz_urls": {
+        "500k": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/6614cc09-994d-4315-87dc-acbf67765545_ceramic_500k.spz",
+        "100k": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/1ba0dc62-c194-4f40-be6c-58f2f73ff156_dust_100k.spz",
+        "150k": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/96e0fa15-9a5d-4c99-8d0c-78297d0cd3a4_ceramic_150k.spz",
+        "full_res": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/aaa4ce05-c99a-494e-a083-089c19f7bbb1_ceramic.spz"
+      },
+      "semantics_metadata": {
+        "metric_scale_factor": 1.0157882,
+        "ground_plane_offset": 0.59366786
+      }
+    },
+    "thumbnail_url": "https://cdn.marble.worldlabs.ai/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc/b262f4c3-bdbb-4933-9a6a-cf7340c4bbca_sand_mpi/thumbnail.webp",
+    "caption": "Song-specific direction for 'fall in love (music video)': Build a symmetrical subterranean transit nave with a crimson central axis and towering geometric pylons. The analysis indicates genre electronic (47%), mood party, and instrumentation female vocalists; leading tags are electronic, dance, House, electro, electronica. Let those qualities control spatial rhythm, density, with a laser vermillion, saturated amber, and sharp xenon-white accent palette. Make this world visually distinct for this song. Base visual specification: Visual Direction Spec Sheet: Geometric Color-Field Neo-Noir 1. Style Definition & Creative Philosophy Geometric Color-Field Neo-Noir is a reductive architectural aesthetic that synthesizes Mark Rothko’s luminous atmospheric color fields, Piet Mondrian’s orthogonal grid discipline, and cyberpunk/neo-noir worldbuilding. The aesthetic intentionally rejects high-frequency video game clutter, photorealistic texture noise, and figurative distraction in favor of monumental geometric mass, high-contrast chiaroscuro, and breathing planes of self-illuminating color. 2. Core Visual Rules & Constraints Strict Non-Figurative Policy: Strictly zero humans, crowds, drivers, or characters. The city itself is the sole protagonist. Reductive Geometry over Micro-Detail: Architecture is deconstructed into massive rectangular slabs, stepped ziggurat blocks, and clean linear perspective axes. Impressionistic Environmental Layer: Details exist only as restrained visual cues: Concentric circular ripple rings on flat dark puddles. Diffused circular halos from isolated sodium streetlamps. Abstract vertical neon sign bars and rectangular glyphs without readable brand logos. Subtle vertical rain streaks catching directional rim light. Absence of Diffuse Ambient Light: Deep, uncompromised negative space (#000000) anchors every frame, allowing linear neon vectors and color fields to achieve maximum luminance. 3. Color Architecture & Palette Matrix | Role | Color Name |"
+  },
+  "created_at": null,
+  "updated_at": null,
+  "permission": {
+    "public": false,
+    "allowed_readers": [],
+    "allowed_writers": [],
+    "allow_id_access": false
+  },
+  "world_prompt": null,
+  "world_marble_url": "https://marble.worldlabs.ai/world/4c5e27c0-7ef8-4b52-83ee-e1b9e79d7ebc",
+  "model": null
+}

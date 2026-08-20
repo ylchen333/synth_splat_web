@@ -1,0 +1,6 @@
+librosa>=0.11,<0.12
+numpy>=2,<3
+soundfile>=0.13,<0.14
+onnxruntime>=1.20,<2
+
+# Native Essentia is optional on platforms where its wheels are available.

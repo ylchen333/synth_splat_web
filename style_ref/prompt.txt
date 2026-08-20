@@ -1,0 +1,163 @@
+Visual Direction Spec Sheet: Geometric Color-Field Neo-Noir
+
+1. Style Definition & Creative Philosophy
+
+Geometric Color-Field Neo-Noir is a reductive architectural aesthetic that synthesizes Mark Rothko’s luminous atmospheric color fields, Piet Mondrian’s orthogonal grid discipline, and cyberpunk/neo-noir worldbuilding.
+
+The aesthetic intentionally rejects high-frequency video game clutter, photorealistic texture noise, and figurative distraction in favor of monumental geometric mass, high-contrast chiaroscuro, and breathing planes of self-illuminating color.
+
+2. Core Visual Rules & Constraints
+
+
+
+
+
+Strict Non-Figurative Policy: Strictly zero humans, crowds, drivers, or characters. The city itself is the sole protagonist.
+
+
+
+Reductive Geometry over Micro-Detail: Architecture is deconstructed into massive rectangular slabs, stepped ziggurat blocks, and clean linear perspective axes.
+
+
+
+Impressionistic Environmental Layer: Details exist only as restrained visual cues:
+
+
+
+Concentric circular ripple rings on flat dark puddles.
+
+
+
+Diffused circular halos from isolated sodium streetlamps.
+
+
+
+Abstract vertical neon sign bars and rectangular glyphs without readable brand logos.
+
+
+
+Subtle vertical rain streaks catching directional rim light.
+
+
+
+Absence of Diffuse Ambient Light: Deep, uncompromised negative space (#000000) anchors every frame, allowing linear neon vectors and color fields to achieve maximum luminance.
+
+3. Color Architecture & Palette Matrix
+
+| Role | Color Name | Hex Code | Visual Application | | :--- | :--- | :--- | :--- | | Dominant Void | Void Black | #000000 | Sky negative space, unlit architectural monoliths, shadow chasms (60–70% of frame). | | Ground Base | Deep Slate Tarmac | #0E1015 | Wet asphalt planes, canal water basins, industrial slab floors. | | Atmospheric Midtone | Slate Cyan / Cold Fog | #1F2937 | Atmospheric depth haze, distance gradients, wet pavement reflections. | | Primary Warm Accent | Cadmium Sodium Amber | #FF9E00 | Streetlamp halos, steam core plumes, building interior window slits. | | Primary Sharp Accent | Laser Vermillion Crimson | #E60026 | Linear road axes, horizon dividing lines, hazard beacons, neon bar indicators. | | Secondary Cool Accent| Xenon White / Ice Cyan | #E0F2FE | High-speed transit beams, overhead LED linear fixtures, specular puddle rim light. | | Industrial Accent | Phosphor Emerald | #10B981 | Subterranean signal nodes, railway switching indicators, aquatic water gate glow. |
+
+4. Compositional Systems
+
+SYSTEM A: SYMMETRICAL TUNNEL / HIGHWAY PERSPECTIVE
+
++------------------------------------------+
+
+|       VOID BLACK MONOLITHIC MASS         |
+
+|  \                                    /  |
+
+|   \     [DIFFUSED AMBER HALO]        /   |
+
+|----\--------------------------------/----| <-- HORIZON PLANE
+
+|     \                              /     |
+
+|      \    === CRIMSON AXIS ===    /      |
+
+|       \  (CONCENTRIC PUDDLE RINGS)/      |
+
++------------------------------------------+
+
+
+
+SYSTEM B: ORTHOGONAL ZIGGURAT & CHASM ELEVATION
+
++-------------------+----------------------+
+
+| [STEPPED OBSIDIAN |   VOID BLACK SKY     |
+
+|   ZIGGURAT SLAB]  |                      |
+
+|                   |-- [AMBER RECTANGLE] -|
+
+|-------------------|----------------------|
+
+| [VERTICAL CYAN    | [WET REFLECTIVE SLAB |
+
+|   NEON BAR]       |   WITH COLOR DRIPS]  |
+
++-------------------+----------------------+
+
+
+
+
+
+Framing: 16:9 cinematic baseline (adaptable to 21:9 ultrawide).
+
+
+
+Perspective: Strict one-point central convergence or pure orthogonal frontal elevation.
+
+
+
+Balance: Rothko-style soft feathered edge gradients inside Mondrian-style structural black bounding blocks.
+
+5. Sector Guide & Worldbuilding Modules
+
+
+
+
+
+Highway Overpasses & Sluice Tunnels: Symmetrical perspective, central red light axis, mirror tarmac with circular rain ripples.
+
+
+
+Brutalist Ziggurat Skylines: Stepped dark monoliths, floating amber/crimson signage rectangles diffused through rain haze.
+
+
+
+Subterranean Power Naves: Cavernous vertical pillars framing suspended molten-amber rectangular light fields over liquid floor planes.
+
+
+
+Industrial Water Gates & Canals: Horizontal floodwall slabs, emerald/navy water reflections, and sodium pier globes.
+
+
+
+Aerial Skybridge Chasms: High vertical canyons bisected by a single razor-thin horizontal transit beam.
+
+
+
+Energy Plazas & Cooling Towers: Symmetrical hyperbolic curved silhouettes framing a central vertical plume of amber steam.
+
+
+
+Automated Switching Rail Yards: Converging steel rail vectors, low-profile green phosphor signal dots, and red laser clearance lines.
+
+6. Live Stage & Motion Production Directives
+
+
+
+
+
+Camera Velocity: Slow, hypnotic forward dolly (0.5m/s) during sonic build-ups; instantaneous perspective jump cuts or 90° axial rotations on musical drops.
+
+
+
+Audio-Reactivity:
+
+
+
+Sub-bass / Kicks (40–100 Hz): Modulates the vertical expansion of the central amber/crimson color fields and triggers crisp specular flashes on wet puddle planes.
+
+
+
+Mid-range Synth Leads: Modulates rain streak density and the lateral breathing width of the atmospheric cyan haze.
+
+
+
+High-frequency Transients (Hi-hats/Claps): Triggers micro-strobe flashes along the razor-thin laser grid lines.
+
+
+
+Shader Implementation: Raymarched heightmap displacement with custom multi-pass blur on color field borders and analytical planar reflections on water planes.

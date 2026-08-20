@@ -8,3 +8,7 @@ dist/
 *.spz
 *.splat
 
+
+
+./local/
+.env

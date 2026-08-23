@@ -1,4 +1,4 @@
-import { cp, copyFile, mkdir, rm } from "node:fs/promises";
+import { cp, mkdir, rm } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 
@@ -9,18 +9,3 @@ const output = path.join(projectRoot, "dist");
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
 await cp(source, output, { recursive: true });
-
-const worldsOutput = path.join(output, "worlds");
-await mkdir(worldsOutput, { recursive: true });
-const worlds = {
-  "aerotheworld.spz": "rotheworld-audio",
-  "fall-in-love.spz": "fall-in-love-music-video",
-  "hardx.spz": "hardx-official-audio",
-  "ketamina.spz": "yaego-ku-ka-ketamina",
-};
-for (const [fileName, directory] of Object.entries(worlds)) {
-  await copyFile(
-    path.join(projectRoot, "preprocess", "worlds", directory, "world.spz"),
-    path.join(worldsOutput, fileName),
-  );
-}

@@ -14,11 +14,15 @@ gaussian/candy.spz
 gaussian/jungle.spz
 gaussian/mushroom.spz
 gaussian/techno.spz
-worlds/aerotheworld.spz
-worlds/fall-in-love.spz
-worlds/hardx.spz
-worlds/ketamina.spz
+worlds/rotheworld-audio/world.spz
+worlds/fall-in-love-music-video/world.spz
+worlds/hardx-official-audio/world.spz
+worlds/yaego-ku-ka-ketamina/world.spz
 ```
+
+The `worlds/` keys keep the `preprocess/worlds/<slug>/world.spz` folder layout (so the whole
+`preprocess/worlds/` directory can be uploaded as-is); `functions/worlds/[[asset]].js` maps the
+viewer's short world names to these R2 keys.
 
 The account S3 endpoint is:
 

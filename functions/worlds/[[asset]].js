@@ -1,8 +1,8 @@
-const ASSETS = new Set([
-  "aerotheworld.spz",
-  "fall-in-love.spz",
-  "hardx.spz",
-  "ketamina.spz",
+const ASSETS = new Map([
+  ["aerotheworld.spz", "rotheworld-audio/world.spz"],
+  ["fall-in-love.spz", "fall-in-love-music-video/world.spz"],
+  ["hardx.spz", "hardx-official-audio/world.spz"],
+  ["ketamina.spz", "yaego-ku-ka-ketamina/world.spz"],
 ]);
 
 function assetName(params) {
@@ -29,9 +29,10 @@ export async function onRequest({ request, env, params }) {
   }
 
   const name = assetName(params);
-  if (!ASSETS.has(name)) return new Response("Splat asset not found", { status: 404 });
+  const target = ASSETS.get(name);
+  if (!target) return new Response("Splat asset not found", { status: 404 });
 
-  const key = `worlds/${name}`;
+  const key = `worlds/${target}`;
   if (request.method === "HEAD") {
     const object = await env.SPLATS.head(key);
     if (!object) return new Response("Splat asset not found", { status: 404 });

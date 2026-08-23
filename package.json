@@ -4,7 +4,10 @@
   "private": true,
   "scripts": {
     "build": "node scripts/build-pages.mjs",
-    "dev": "npm run build && wrangler pages dev dist"
+    "dev": "npm run build && wrangler pages dev dist",
+    "build:live": "npm run build",
+    "build:local": "node scripts/build-local.mjs",
+    "dev:local": "npm run build:local && wrangler pages dev local"
   },
   "devDependencies": {
     "wrangler": "^4.0.0"

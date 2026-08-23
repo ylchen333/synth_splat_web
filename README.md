@@ -14,6 +14,10 @@ gaussian/candy.spz
 gaussian/jungle.spz
 gaussian/mushroom.spz
 gaussian/techno.spz
+worlds/aerotheworld.spz
+worlds/fall-in-love.spz
+worlds/hardx.spz
+worlds/ketamina.spz
 ```
 
 The account S3 endpoint is:
@@ -22,19 +26,23 @@ The account S3 endpoint is:
 https://552f4147377920f7d0b031b6a89bdcaa.r2.cloudflarestorage.com
 ```
 
-That endpoint is for authenticated S3 tools. It is intentionally not embedded in browser code. Pages accesses the bucket through the `SPLATS` R2 binding, and the browser requests same-origin paths such as `/gaussian/candy.spz`.
+That endpoint is for authenticated S3 tools. It is intentionally not embedded in browser code. Pages accesses the bucket through the `SPLATS` R2 binding, and the browser requests same-origin paths such as `/gaussian/candy.spz` and `/worlds/aerotheworld.spz`.
 
 ## Local development
 
-Install dependencies, build, and start Pages development:
+Install dependencies, create the self-contained local build, and start the local viewer:
 
 ```bash
 npm install
-npm run build
-npx wrangler pages dev dist
+npm run dev:local
 ```
 
-Open the URL Wrangler prints. Wrangler uses a local R2 simulation by default, so the UI will load but worlds require the five expected objects in the simulated `SPLATS` bucket. To test against the real bucket, add `"remote": true` to the R2 binding only in a deliberate development configuration.
+Open the URL Wrangler prints. This builds into the ignored `local/` directory and copies
+the generated worlds from `preprocess/worlds`, so local viewing does not depend on R2.
+
+To create the local files without starting the server, run `npm run build:local`.
+The Cloudflare/live build remains separate: `npm run build:live` (or the existing
+`npm run build`) writes to `dist/`.
 
 ## Cloudflare Pages Git integration
 

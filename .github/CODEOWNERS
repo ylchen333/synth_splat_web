@@ -1,0 +1,12 @@
+# Live Cloudflare application and deployment configuration
+/viewer/ @ylchen333
+/functions/ @ylchen333
+/scripts/build-pages.mjs @ylchen333
+/scripts/build-pages.sh @ylchen333
+/wrangler.jsonc @ylchen333
+/package.json @ylchen333
+/package-lock.json @ylchen333
+
+# Prevent ownership rules from being changed without owner review
+/.github/CODEOWNERS @ylchen333
+/.github/workflows/ @ylchen333

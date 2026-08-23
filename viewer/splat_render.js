@@ -4,17 +4,22 @@ import { PointerLockControls } from "three/addons/controls/PointerLockControls.j
 import { AudioAnalysis } from "./audio-analysis.js?v=2";
 import { MORPH_EFFECT_DEFINITIONS, morphLabModeId, morphLabShaderFunctions } from "./morph.js";
 
-// ---------- locally selectable splat worlds ----------
+// ---------- selectable splat worlds ----------
 //   url:  splat file
 //   flip: file is Z-up, rotate to Y-up (the Blender-exported PLY needs this)
 //   y:    vertical offset to align worlds
 //   ctr:  point (raw splat coords, before flip/offset) the audio pulses stay
 //         centered on — set per world or the bass "breathing" drifts sideways
 const WORLDS = {
-  "aerotheworld": { label: "ÆROTHEWORLD",          url: "./worlds/aerotheworld.spz", flip: false, y: -1.5, ctr: [0, 0, 0] },
-  "fall-in-love": { label: "fall in love",         url: "./worlds/fall-in-love.spz", flip: false, y: -1.5, ctr: [0, 0, 0] },
-  "hardx":        { label: "HARDX",                url: "./worlds/hardx.spz",        flip: false, y: -1.5, ctr: [0, 0, 0] },
-  "ketamina":     { label: "yaego, kučka - ketamina", url: "./worlds/ketamina.spz", flip: false, y: -1.5, ctr: [0, 0, 0] },
+  "default":      { label: "Main",                   url: "/gaussian/point_cloud_1.ply", flip: true,  y: 0,    ctr: [8.342, 8.314, 1.009] },
+  "jungle":       { label: "Jungle",                 url: "/gaussian/jungle.spz",       flip: false, y: -1.5, ctr: [0, 0, 0] },
+  "mushroom":     { label: "Mushroom",               url: "/gaussian/mushroom.spz",     flip: false, y: -1.5, ctr: [0, 0, 0] },
+  "candy":        { label: "Candy",                  url: "/gaussian/candy.spz",        flip: false, y: -1.5, ctr: [0, 0, 0] },
+  "techno":       { label: "Techno",                 url: "/gaussian/techno.spz",       flip: false, y: -1.5, ctr: [0, 0, 0] },
+  "aerotheworld": { label: "ÆROTHEWORLD",            url: "/worlds/aerotheworld.spz",   flip: false, y: -1.5, ctr: [0, 0, 0] },
+  "fall-in-love": { label: "fall in love",           url: "/worlds/fall-in-love.spz",   flip: false, y: -1.5, ctr: [0, 0, 0] },
+  "hardx":        { label: "HARDX",                  url: "/worlds/hardx.spz",          flip: false, y: -1.5, ctr: [0, 0, 0] },
+  "ketamina":     { label: "yaego, kučka - ketamina", url: "/worlds/ketamina.spz",       flip: false, y: -1.5, ctr: [0, 0, 0] },
 };
 const XFADE_SECONDS = 8;
 const PRELOAD_ALL = false;  // generated song worlds are ~30 MB each; load them on selection

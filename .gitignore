@@ -10,5 +10,5 @@ dist/
 
 
 
-./local/
+/local/
 .env

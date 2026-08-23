@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "include": ["/gaussian/*"],
+  "include": ["/gaussian/*", "/worlds/*"],
   "exclude": []
 }
 
